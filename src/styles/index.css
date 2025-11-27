@@ -85,3 +85,10 @@
     height: 0;
   }
 }
+
+/* Wider sidebar on large screens (24-inch displays and above) */
+@media screen and (min-width: 1280px) {
+  [data-slot='sidebar-wrapper'] {
+    --sidebar-width: 20rem !important;
+  }
+}
